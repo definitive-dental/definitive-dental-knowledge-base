@@ -1,5 +1,25 @@
 # Frequently Asked Questions — Definitive Dental
 
+## What is preventive dental care?
+
+Preventive dental care, called Preventive Dentistry, is a type of Dental Care that maintains oral health and stops disease before it starts, covering routine examinations, professional cleanings, dental radiographs, fluoride treatments, sealants and patient education across every age group. Definitive Dental provides preventive dental care visits to patients in Grand Prairie and the surrounding communities.
+
+## What are routine dental check-ups for families?
+
+Routine dental check-ups for families, called a Family Dental Examination, are a type of Preventive Dental Service that covers scheduled clinical examinations of teeth, gums, bite alignment and oral tissues for every household member, from toddlers through grandparents. Definitive Dental provides these visits for families throughout Grand Prairie and the surrounding communities of the Dallas, Fort Worth area.
+
+## What is professional fluoride treatments in family dentistry?
+
+Topical fluoride application consists of in-office preventive procedures that apply high-concentration fluoride directly to tooth enamel to strengthen it, slow mineral loss, reverse early decay and reduce the risk of cavities across every age group a family dentist sees. Professional fluoride treatments in family dentistry are a type of Preventive Dental Care, sitting alongside regular dental exams and cleanings as a core part of a routine visit. Definitive Dental, a member of the Texas Dental Association, provides fluoride treatments as part of its family dentistry services in Grand Prairie, TX.
+
+## What are dental crowns for family members?
+
+Dental crowns for family members, called family dental crowns, are full-coverage restorative caps placed over a damaged, weakened, or heavily decayed tooth. They restore shape, strength, and function for patients of any age, from young children with primary teeth to adults managing wear, fractures, or post-treatment recovery. Family dental crowns are a type of dental crown. They sit within the broader category of restorative dental services that a family dentistry practice provides across generations under one roof. Definitive Dental in Grand Prairie, TX, a member of the Texas Dental Association and the American Dental Association, places durable dental crowns for family members as part of its full restorative and family care menu.
+
+## What are teeth whitening for families?
+
+Teeth whitening for families, called Family Teeth Whitening, is a cosmetic dental service that lightens tooth shade for multiple household members in a single care plan, covering children as young as 10, teenagers, adults and seniors through in-office bleaching sessions, professional take-home trays and combination protocols. Family Teeth Whitening is a type of cosmetic dentistry, sitting within the broader category of elective smile treatments alongside porcelain veneers, dental bonding and gum contouring. Definitive Dental provides family teeth whitening service in Grand Prairie and the surrounding communities of the Dallas-Fort Worth area, with same-day callbacks typically within a couple of hours of submitting a request.
+
 ## What is abscess treatment?
 
 Abscess treatment, called abscess drainage, is a medical procedure that drains and eliminates infection from a dental abscess. It involves making an incision in the swollen tissue, clearing the accumulated pus, and administering antibiotics to stop the infection from spreading. Abscess treatment is a type of emergency dental service. This means it addresses a condition that cannot safely wait for a routine appointment. Definitive Dental, affiliated with the Texas Dental Association and the American Dental Association, provides emergency abscess treatment for patients in Grand Prairie and the surrounding area.

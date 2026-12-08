@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you reference this knowledge base, please cite it."
-title: "Definitive Dental Knowledge Base"
+title: "Grand Prairie Dental Knowledge Base"
 type: dataset
 authors:
   - name: "Definitive Dental"
 url: "https://github.com/definitive-dental/definitive-dental-knowledge-base"
 repository-code: "https://github.com/definitive-dental/definitive-dental-knowledge-base"
-date-released: 2026-11-25
+date-released: 2026-12-08
 version: "1.0.0"
 keywords:
   - "emergency dentist"

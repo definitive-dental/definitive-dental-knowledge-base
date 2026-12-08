@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Definitive Dental Knowledge Base",
+  "name": "Grand Prairie Dental Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -10,6 +10,25 @@
   "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
+      {
+        "group": "General & Family Dentistry",
+        "pages": [
+          "preventive-dental-care",
+          "professional-fluoride-treatments-in-family-dentistry"
+        ]
+      },
+      {
+        "group": "Cosmetic Dentistry",
+        "pages": [
+          "teeth-whitening-for-families"
+        ]
+      },
+      {
+        "group": "Restorative Dentistry",
+        "pages": [
+          "dental-crowns-for-family-members"
+        ]
+      },
       {
         "group": "Oral Surgery & Root Canals",
         "pages": [
@@ -28,6 +47,7 @@
       {
         "group": "More Topics",
         "pages": [
+          "routine-dental-check-ups-for-families",
           "facial-swelling",
           "jaw-pain",
           "oral-trauma",
