@@ -15,11 +15,14 @@
         "pages": [
           "preventive-dental-care",
           "professional-fluoride-treatments-in-family-dentistry",
+          "resin-based-sealants",
           "glass-ionomer-sealants",
           "malocclusion-and-sealant-use",
+          "cavity-prevention-programs",
           "ada-sealant-recommendations",
           "clinical-sealant-trials",
-          "texas-dental-association-sealant-standards"
+          "texas-dental-association-sealant-standards",
+          "childhood-caries-prevention"
         ]
       },
       {
@@ -67,6 +70,7 @@
           "caries-risk-assessment",
           "tooth-decay-risk-assessment",
           "food-debris",
+          "oral-health-promotion",
           "definitive-dental-reviews"
         ]
       },
