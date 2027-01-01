@@ -17,25 +17,29 @@
           "professional-fluoride-treatments-in-family-dentistry",
           "resin-based-sealants",
           "glass-ionomer-sealants",
+          "composite-resin-sealants",
           "malocclusion-and-sealant-use",
           "cavity-prevention-programs",
           "ada-sealant-recommendations",
           "clinical-sealant-trials",
           "texas-dental-association-sealant-standards",
           "childhood-caries-prevention",
+          "decay-prevention",
           "sealant-application-process"
         ]
       },
       {
         "group": "Cosmetic Dentistry",
         "pages": [
-          "teeth-whitening-for-families"
+          "teeth-whitening-for-families",
+          "bonding-agent"
         ]
       },
       {
         "group": "Restorative Dentistry",
         "pages": [
-          "dental-crowns-for-family-members"
+          "dental-crowns-for-family-members",
+          "preventive-resin-restoration"
         ]
       },
       {
